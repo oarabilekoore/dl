@@ -1,0 +1,20 @@
+{
+  "name": "dl",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/acorn": "^4.0.6",
+    "@types/bun": "latest",
+    "vite": "^8.4.2"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "acorn": "^8.19.0",
+    "astring": "^1.9.0"
+  }
+}
